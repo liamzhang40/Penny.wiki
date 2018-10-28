@@ -1,6 +1,8 @@
 # Items to Work on:
 ### Front End
 * http://liam-zhang.com/Rowan-Technology/ (prototype) (https://github.com/liamzhang40/Rowan-Technology)
+* Add Redux
+* Change to CSS display: grid
 * Google Map API
 
 ### Back End
